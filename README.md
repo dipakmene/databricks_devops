@@ -1,3 +1,2 @@
-# databricks_devops
-My first Databricks repository on GitHub
-Testing the Devops integration
+# Databricks DevOps Training
+My first push and commit.
